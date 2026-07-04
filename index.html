@@ -1,0 +1,2171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noortech Techventures | Smart Security • Networking • Automation</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:
+radial-gradient(circle at top right,
+rgba(13,110,253,.15),
+transparent 30%),
+
+radial-gradient(circle at bottom left,
+rgba(0,212,255,.1),
+transparent 40%),
+
+#07152b;
+
+color:#fff;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:white;
+}
+
+img{
+width:100%;
+display:block;
+}
+
+:root{
+--primary:#0d6efd;
+--secondary:#102542;
+--dark:#07152b;
+--light:#ffffff;
+--card:#102b52;
+--amber:#ffb703;
+--line:#1e3a63;
+--muted:#89a0c2;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+background:rgba(7,21,43,0.95);
+backdrop-filter:blur(10px);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+}
+
+.hero-logo{
+width:180px;
+margin-bottom:20px;
+animation:floatLogo 4s ease-in-out infinite;
+}
+
+@keyframes floatLogo{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.nav-links li{
+position:relative;
+}
+
+.nav-links a:hover{
+color:#4da3ff;
+}
+
+.dropdown{
+display:none;
+position:absolute;
+top:35px;
+left:0;
+background:#102542;
+min-width:230px;
+border-radius:8px;
+overflow:hidden;
+}
+
+.dropdown a{
+display:block;
+padding:12px;
+}
+
+.dropdown a:hover{
+background:#0d6efd;
+}
+
+.nav-links li:hover .dropdown{
+display:block;
+}
+
+.menu-btn{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:65px;
+margin-bottom:20px;
+animation:fadeTitle 4s infinite;
+}
+
+@keyframes fadeTitle{
+0%{opacity:1;}
+50%{opacity:.3;}
+100%{opacity:1;}
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+border-radius:50px;
+background:var(--primary);
+margin:5px;
+transition:.3s;
+border:none;
+cursor:pointer;
+font-size:15px;
+color:#fff;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#4da3ff;
+}
+
+.section-sub{
+text-align:center;
+color:var(--muted);
+max-width:650px;
+margin:-25px auto 40px;
+font-size:15px;
+}
+
+.filter-buttons{
+text-align:center;
+margin-bottom:30px;
+}
+
+.filter-buttons button{
+padding:10px 20px;
+margin:5px;
+border:none;
+border-radius:30px;
+background:#12335f;
+color:white;
+cursor:pointer;
+}
+
+.filter-buttons button:hover{
+background:#0d6efd;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:20px;
+
+overflow:hidden;
+
+transition:.4s;
+
+box-shadow:0 8px 30px rgba(0,0,0,.35);
+
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card-content{
+padding:20px;
+}
+
+.price{
+font-size:22px;
+color:#4da3ff;
+font-weight:bold;
+margin:10px 0;
+}
+
+.card-buttons{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.small-btn{
+padding:10px 15px;
+background:#0d6efd;
+border-radius:30px;
+font-size:14px;
+border:none;
+cursor:pointer;
+color:#fff;
+}
+
+.small-btn.quote-add{
+background:transparent;
+border:1px solid #4da3ff;
+color:#4da3ff;
+}
+.small-btn.quote-add:hover{
+background:#4da3ff;
+color:#07152b;
+}
+
+.service-card{
+text-align:center;
+padding:30px;
+}
+
+.service-card i{
+font-size:50px;
+margin-bottom:20px;
+color:#4da3ff;
+}
+
+.about{
+line-height:1.8;
+font-size:18px;
+text-align:center;
+max-width:1000px;
+margin:auto;
+}
+
+.project-slider{
+overflow:hidden;
+white-space:nowrap;
+position:relative;
+}
+
+.slide-track{
+display:inline-flex;
+animation:scroll 30s linear infinite;
+}
+
+.project{
+width:350px;
+margin-right:20px;
+background:#102542;
+border-radius:15px;
+overflow:hidden;
+}
+
+@keyframes scroll{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(-50%);
+}
+}
+
+.partner-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.partner-card{
+background:#102542;
+padding:30px;
+text-align:center;
+border-radius:15px;
+transition:.3s;
+}
+
+.partner-card:hover{
+background:#0d6efd;
+}
+
+.social-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.social-card{
+background:#102542;
+padding:20px;
+text-align:center;
+border-radius:15px;
+}
+
+.social-card i{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.contact-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+border-radius:10px;
+}
+
+.contact-form button{
+width:100%;
+padding:15px;
+border:none;
+background:#0d6efd;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.footer{
+background:#04101f;
+padding:40px 8%;
+text-align:center;
+}
+.whatsapp-float{
+position:fixed;
+width:60px;
+height:60px;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+z-index:9999;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(37,211,102,.7);}
+70%{box-shadow:0 0 0 20px rgba(37,211,102,0);}
+100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+.quote-float{
+position:fixed;
+width:60px;
+height:60px;
+bottom:98px;
+right:25px;
+background:var(--primary);
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+z-index:9999;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+border:none;
+cursor:pointer;
+}
+.quote-float .badge{
+position:absolute;
+top:-4px;
+right:-4px;
+background:var(--amber);
+color:#07152b;
+font-size:11px;
+font-weight:700;
+min-width:20px;
+height:20px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:0 4px;
+font-family:'Segoe UI',sans-serif;
+}
+
+.footer-links{
+margin:20px 0;
+}
+
+.footer-links a{
+margin:0 10px;
+}
+
+@media(max-width:900px){
+
+.menu-btn{
+display:block;
+}
+
+.nav-links{
+display:none;
+flex-direction:column;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#07152b;
+padding:20px;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.dropdown{
+position:static;
+display:none;
+}
+
+.contact-wrapper{
+grid-template-columns:1fr;
+}
+
+.hero-content h1{
+font-size:40px;
+}
+}
+
+/* QUOTE BUILDER STYLES */
+#quote-builder{background:rgba(255,255,255,.02);}
+.qb-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;}
+@media(max-width:900px){.qb-grid{grid-template-columns:1fr;}}
+.qb-panel{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px;margin-bottom:20px;}
+.qb-panel h3.qb-h{font-family:'Space Grotesk',sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#4da3ff;margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.qb-panel h3.qb-h::before{content:'';width:6px;height:6px;background:#4da3ff;border-radius:50%;}
+.client-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.client-fields .full{grid-column:1/-1;}
+.qb-panel label{display:block;font-size:11px;color:var(--muted);margin-bottom:5px;letter-spacing:.03em;}
+.qb-panel input,.qb-panel select,.qb-panel textarea{width:100%;padding:10px 12px;border-radius:8px;background:#0e2140;border:1px solid var(--line);color:#fff;font-size:14px;}
+.qb-panel input:focus,.qb-panel textarea:focus{outline:none;border-color:var(--primary);}
+.qb-panel textarea{resize:vertical;min-height:60px;}
+.cat-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+.cat-tab{padding:7px 13px;border-radius:20px;font-size:12px;cursor:pointer;background:#0e2140;border:1px solid var(--line);color:var(--muted);white-space:nowrap;}
+.cat-tab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.item-search{margin-bottom:12px;}
+.item-list{max-height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:4px;}
+.item-list::-webkit-scrollbar{width:6px;}
+.item-list::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px;}
+.item-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 13px;border-radius:10px;background:#0e2140;}
+.item-info{flex:1;min-width:0;}
+.item-info .iname{font-size:13.5px;font-weight:500;}
+.item-info .idesc{font-size:11.5px;color:var(--muted);margin-top:2px;}
+.item-price{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--amber);white-space:nowrap;}
+.add-btn{background:var(--primary);border:none;color:#fff;width:30px;height:30px;border-radius:8px;cursor:pointer;font-size:16px;line-height:1;flex-shrink:0;}
+.qi-row{background:#0e2140;border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:1fr auto auto auto;gap:12px;align-items:center;}
+.qi-name{font-size:13px;}
+.qi-name .cat{display:block;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:1px;}
+.qi-qty{display:flex;align-items:center;gap:6px;}
+.qi-qty button{width:24px;height:24px;border-radius:6px;border:1px solid var(--line);background:#122a4d;color:#fff;cursor:pointer;font-size:13px;}
+.qi-qty input{width:42px;text-align:center;padding:5px;font-family:'JetBrains Mono',monospace;font-size:13px;background:#122a4d;border:1px solid var(--line);border-radius:6px;color:#fff;}
+.qi-line-total{font-family:'JetBrains Mono',monospace;font-size:13.5px;color:var(--amber);min-width:80px;text-align:right;}
+.qi-remove{background:none;border:none;color:var(--muted);cursor:pointer;font-size:16px;padding:2px 4px;}
+.qi-remove:hover{color:#ff6b6b;}
+.qb-empty{color:var(--muted);font-size:13px;text-align:center;padding:30px 10px;border:1px dashed var(--line);border-radius:10px;}
+.qb-totals{border-top:1px solid var(--line);padding-top:14px;font-family:'JetBrains Mono',monospace;font-size:13.5px;}
+.qb-totals-row{display:flex;justify-content:space-between;padding:5px 0;color:var(--muted);}
+.qb-totals-row.grand{color:#fff;font-size:17px;font-weight:600;border-top:1px solid var(--line);margin-top:6px;padding-top:12px;}
+.qb-totals-row.grand .val{color:var(--amber);}
+.adjust-row{display:flex;gap:10px;margin-top:12px;}
+.adjust-row>div{flex:1;}
+.qb-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
+.qb-btn{flex:1;min-width:150px;padding:13px;border-radius:10px;border:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:13.5px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;}
+.qb-btn.primary{background:var(--primary);}
+.qb-btn.ghost{background:transparent;border:1px solid var(--line);color:#fff;}
+.qb-btn.wa{background:#25D366;color:#08350f;}
+.qb-btn.pay{background:var(--amber);color:#07152b;}
+.payment-box{background:#0e2140;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:13px;line-height:1.7;}
+.payment-box strong{color:#4da3ff;}
+.offline-note{font-size:11.5px;color:var(--muted);margin-top:10px;}
+@media print{
+  header,.hero,#products,#services,#about,#partners,#social,.whatsapp-float,.quote-float,footer,section:not(#quote-builder),.qb-panel{visibility:hidden!important;}
+  #quote-builder{visibility:visible!important;position:absolute;top:0;left:0;width:100%;padding:0;background:#fff;color:#07152b;}
+  #printSheet{display:block!important;visibility:visible!important;position:relative;padding:20px;}
+  #printSheet *{visibility:visible!important;}
+  .p-header{display:flex;justify-content:space-between;border-bottom:3px solid #0d6efd;padding-bottom:16px;margin-bottom:20px;}
+  .p-brand h1{font-family:'Space Grotesk';font-size:22px;color:#07152b;}
+  .p-brand p{font-size:11px;color:#555;margin-top:2px;}
+  .p-meta{text-align:right;font-size:12px;color:#333;}
+  .p-meta .qn{font-size:15px;font-weight:700;color:#0d6efd;}
+  .p-clients{display:flex;justify-content:space-between;margin-bottom:20px;font-size:12.5px;}
+  .p-clients div{max-width:45%;}
+  .p-clients h4{font-size:10.5px;text-transform:uppercase;color:#0d6efd;margin-bottom:6px;letter-spacing:.05em;}
+  #printSheet table{width:100%;border-collapse:collapse;font-size:12.5px;margin-bottom:18px;}
+  #printSheet th{background:#07152b;color:#fff;text-align:left;padding:9px 10px;font-size:11px;text-transform:uppercase;letter-spacing:.03em;}
+  #printSheet td{padding:8px 10px;border-bottom:1px solid #ddd;color:#07152b;}
+  td.num,th.num{text-align:right;}
+  .p-cat{font-size:10px;color:#0d6efd;text-transform:uppercase;}
+  .p-totals{width:280px;margin-left:auto;font-size:13px;}
+  .p-totals div{display:flex;justify-content:space-between;padding:5px 0;}
+  .p-totals .grand{border-top:2px solid #07152b;margin-top:6px;padding-top:8px;font-weight:700;font-size:15px;}
+  .p-notes,.p-payment{margin-top:16px;font-size:11.5px;color:#333;}
+  .p-payment h4{font-size:10.5px;text-transform:uppercase;color:#0d6efd;margin-bottom:6px;}
+  .p-footer{margin-top:24px;padding-top:14px;border-top:1px solid #ddd;font-size:11px;color:#666;display:flex;justify-content:space-between;}
+}
+#printSheet{display:none;}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">
+
+<img
+src="Images_/noortech-logo.jpg.jpg"
+alt="Noortech Techventures"
+style="height:60px;width:auto;">
+
+</div>
+
+<ul class="nav-links" id="menu">
+
+<li><a href="#home">Home</a></li>
+
+<li>
+<a href="#">Products ▼</a>
+
+<div class="dropdown">
+
+<a href="#products">CCTV Cameras</a>
+<a href="#products">Networking</a>
+<a href="#products">Access Control</a>
+<a href="#products">Biometric Systems</a>
+<a href="#products">Alarm Systems</a>
+<a href="#products">Electric Fence</a>
+<a href="#products">Starlink</a>
+<a href="#products">Solar Products</a>
+
+</div>
+</li>
+
+<li>
+
+<a href="#">Services ▼</a>
+
+<div class="dropdown">
+
+<a href="#services">CCTV Installation</a>
+<a href="#services">Network Installation</a>
+<a href="#services">Structured Cabling</a>
+<a href="#services">Access Control</a>
+<a href="#services">Biometric Systems</a>
+<a href="#services">VoIP Systems</a>
+<a href="#services">Alarm Systems</a>
+<a href="#services">Electric Fence</a>
+<a href="#services">Starlink Installation</a>
+<a href="#services">Solar Installation</a>
+
+</div>
+
+</li>
+
+<li><a href="#quote-builder">Get Quote</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#partners">Partners</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn" onclick="toggleMenu()">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<img
+src="images/noortech-logo.jpg"
+class="hero-logo">
+
+<h1>NOORTECH TECHVENTURES</h1>
+
+<p>Smart Security • Networking • Automation</p>
+
+<a href="#products" class="btn">
+View Products
+</a>
+
+<a href="#quote-builder" class="btn" style="background:transparent;border:2px solid #fff;">
+Build My Own Quote
+</a>
+
+<a href="https://wa.me/254780636387" class="btn">
+Request Quote
+</a>
+
+</div>
+
+</section>
+<!-- PRODUCTS SECTION -->
+
+<section id="products">
+
+<h2 class="section-title">
+Our Products
+</h2>
+
+<div class="filter-buttons">
+
+<button onclick="filterProducts('all')">All</button>
+<button onclick="filterProducts('cctv')">CCTV</button>
+<button onclick="filterProducts('network')">Networking</button>
+<button onclick="filterProducts('access')">Access Control</button>
+<button onclick="filterProducts('biometric')">Biometric</button>
+<button onclick="filterProducts('alarm')">Alarm</button>
+<button onclick="filterProducts('fence')">Electric Fence</button>
+<button onclick="filterProducts('starlink')">Starlink</button>
+<button onclick="filterProducts('solar')">Solar</button>
+
+</div>
+
+<div class="grid">
+
+<div class="card product-card cctv">
+<img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=800" alt="CCTV Camera">
+<div class="card-content">
+<h3>2MP Hikvision Dome Camera</h3>
+<div class="price">KES 4,500</div>
+<p>High definition indoor surveillance camera with night vision.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20to%20buy%20the%202MP%20Hikvision%20Dome%20Camera">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Tell%20me%20more%20about%20the%202MP%20Hikvision%20Dome%20Camera">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('2MP Hikvision Dome Camera',4500,'CCTV')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card cctv">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800">
+<div class="card-content">
+<h3>8 Channel DVR</h3>
+<div class="price">KES 12,500</div>
+<p>Reliable video recording system for CCTV surveillance.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20to%20buy%20the%208%20Channel%20DVR">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%208%20Channel%20DVR">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('8 Channel DVR',12500,'CCTV')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card network">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800">
+<div class="card-content">
+<h3>24 Port Gigabit Switch</h3>
+<div class="price">KES 16,000</div>
+<p>Managed switch ideal for office networking infrastructure.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20to%20buy%20the%2024%20Port%20Gigabit%20Switch">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%2024%20Port%20Gigabit%20Switch">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('24 Port Gigabit Switch',16000,'Networking')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card network">
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800">
+<div class="card-content">
+<h3>Cat6 Network Cable</h3>
+<div class="price">KES 18,500</div>
+<p>305 Meter box suitable for structured cabling installations.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20to%20buy%20Cat6%20Cable">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20Cat6%20Cable">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('Cat6 Network Cable (305m)',18500,'Networking')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card access">
+<img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=800">
+<div class="card-content">
+<h3>RFID Access Control Kit</h3>
+<div class="price">KES 21,500</div>
+<p>Secure door access solution with RFID card authentication.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20RFID%20Access%20Control%20Kit">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20RFID%20Access%20Control%20Kit">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('RFID Access Control Kit',21500,'Access Control')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card biometric">
+<img src="https://images.unsplash.com/photo-1580894894513-541e068a3e2b?w=800">
+<div class="card-content">
+<h3>ZKTeco Biometric Terminal</h3>
+<div class="price">KES 18,000</div>
+<p>Fingerprint attendance and access management solution.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20ZKTeco%20Biometric%20Terminal">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20ZKTeco%20Biometric%20Terminal">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('ZKTeco Biometric Terminal',18000,'Biometric')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card alarm">
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800">
+<div class="card-content">
+<h3>Wireless Alarm System</h3>
+<div class="price">KES 15,500</div>
+<p>Protect your home or business from intrusion threats.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20Wireless%20Alarm%20System">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20Wireless%20Alarm%20System">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('Wireless Alarm System',15500,'Alarm')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card fence">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800">
+<div class="card-content">
+<h3>Electric Fence Energizer</h3>
+<div class="price">KES 24,500</div>
+<p>Powerful perimeter security solution.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20Electric%20Fence%20Energizer">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20Electric%20Fence%20Energizer">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('Electric Fence Energizer',24500,'Electric Fence')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card starlink">
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800">
+<div class="card-content">
+<h3>Starlink Internet Kit</h3>
+<div class="price">Contact For Pricing</div>
+<p>High-speed satellite internet solution.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Starlink%20Internet%20Kit">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20Starlink%20Internet%20Kit">WhatsApp Inquiry</a>
+</div>
+</div>
+</div>
+
+<div class="card product-card solar">
+<img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800">
+<div class="card-content">
+<h3>550W Solar Panel</h3>
+<div class="price">KES 8,500</div>
+<p>High-efficiency solar energy generation panel.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20550W%20Solar%20Panel">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20550W%20Solar%20Panel">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('550W Solar Panel',8500,'Solar')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card solar">
+<img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=800">
+<div class="card-content">
+<h3>Hybrid Solar Inverter</h3>
+<div class="price">KES 45,000</div>
+<p>Efficient inverter suitable for homes and businesses.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20Hybrid%20Solar%20Inverter">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20Hybrid%20Solar%20Inverter">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('Hybrid Solar Inverter',45000,'Solar')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+<div class="card product-card access">
+<img src="https://images.unsplash.com/photo-1516321310764-8d15f3f3c72c?w=800">
+<div class="card-content">
+<h3>Video Door Phone</h3>
+<div class="price">KES 22,000</div>
+<p>Monitor and communicate with visitors remotely.</p>
+<br>
+<div class="card-buttons">
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20want%20Video%20Door%20Phone">Buy Now</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Inquiry%20for%20Video%20Door%20Phone">WhatsApp Inquiry</a>
+<button class="small-btn quote-add" onclick="quickAdd('Video Door Phone',22000,'Access Control')">+ Add to Quote</button>
+</div>
+</div>
+</div>
+
+</div>
+
+<p style="text-align:center;margin-top:35px;color:var(--muted);">
+Need something not listed here? Browse our <a href="#quote-builder" style="color:#4da3ff;text-decoration:underline;">full catalog of 125+ products &amp; services</a> in the quote builder below.
+</p>
+
+</section>
+
+<!-- SERVICES SECTION -->
+
+<section id="services">
+
+<h2 class="section-title">
+Our Services
+</h2>
+
+<div class="grid">
+
+<div class="card service-card">
+<i class="fas fa-video"></i>
+<h3>CCTV Installation</h3>
+<p>Professional installation and configuration of CCTV surveillance systems for homes, offices, schools, warehouses and businesses.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20CCTV%20Installation%20Service">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('CCTV Systems')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-network-wired"></i>
+<h3>Network Installation</h3>
+<p>LAN, WAN and wireless networking solutions for offices, institutions and commercial buildings.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Network%20Installation">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('Networking')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-plug"></i>
+<h3>Structured Cabling</h3>
+<p>Cat6, Cat6A and Fiber Optic structured cabling solutions for reliable communication networks.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Structured%20Cabling">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('Network Cabling')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-door-open"></i>
+<h3>Access Control Installation</h3>
+<p>Door access systems, magnetic locks, RFID and smart entry solutions.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Access%20Control%20Installation">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('Access Control')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-fingerprint"></i>
+<h3>Biometric Attendance Systems</h3>
+<p>Employee attendance management and biometric authentication systems.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Biometric%20Attendance%20System">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('Access Control')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-phone-volume"></i>
+<h3>VoIP Systems</h3>
+<p>IP telephony systems for organizations seeking modern communication solutions.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20VoIP%20System">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('VOIP & GSM Gateways')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-bell"></i>
+<h3>Alarm Systems</h3>
+<p>Intruder alarm systems and monitoring solutions for property protection.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Alarm%20System">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('Alarm Systems')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-shield-halved"></i>
+<h3>Electric Fence Installation</h3>
+<p>Complete perimeter security systems for homes, institutions and commercial premises.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Electric%20Fence%20Installation">Request Service</a>
+<button class="small-btn quote-add" onclick="goToQuoteCategory('Electric Fence')">+ Add to Quote</button>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-satellite-dish"></i>
+<h3>Starlink Installation</h3>
+<p>Professional Starlink installation and configuration services.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Starlink%20Installation">Request Service</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Please%20send%20quotation%20for%20Starlink%20Installation">Get Quote</a>
+</div>
+
+<div class="card service-card">
+<i class="fas fa-solar-panel"></i>
+<h3>Solar Installation</h3>
+<p>Design, supply and installation of solar power systems.</p>
+<br>
+<a class="small-btn" href="https://wa.me/254780636387?text=I%20need%20Solar%20Installation">Request Service</a>
+<a class="small-btn" href="https://wa.me/254780636387?text=Please%20send%20quotation%20for%20Solar%20Installation">Get Quote</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- QUOTE BUILDER SECTION -->
+<section id="quote-builder">
+
+<h2 class="section-title">Build Your Own Quote</h2>
+<p class="section-sub">Browse our full catalog, add what you need, and get an instant PDF or WhatsApp quotation — no need to wait for a reply. Works even without internet once this page has loaded.</p>
+
+<div class="qb-grid">
+
+  <div>
+    <div class="qb-panel">
+      <h3 class="qb-h">Full Catalog</h3>
+      <input class="item-search" type="text" id="searchBox" placeholder="Search items...">
+      <div class="cat-tabs" id="catTabs"></div>
+      <div class="item-list" id="itemList"></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="qb-panel">
+      <h3 class="qb-h">Your Details</h3>
+      <div class="client-fields">
+        <div><label>Full Name</label><input id="clientName" placeholder="e.g. Jane Wanjiku"></div>
+        <div><label>Phone</label><input id="clientPhone" placeholder="07XX XXX XXX"></div>
+        <div class="full"><label>Email (optional)</label><input id="clientEmail" placeholder="you@email.com"></div>
+        <div class="full"><label>Site / Location</label><input id="clientLocation" placeholder="e.g. Westlands, Nairobi"></div>
+      </div>
+    </div>
+
+    <div class="qb-panel">
+      <h3 class="qb-h">Your Quote — <span id="quoteNumDisplay">QTN-000001</span></h3>
+      <div id="quoteItems">
+        <div class="qb-empty">No items yet. Tap + on any catalog item, or use "Add to Quote" on a product/service above.</div>
+      </div>
+
+      <div class="adjust-row">
+        <div><label>Discount (KES)</label><input type="number" id="discountInput" value="0" min="0"></div>
+        <div><label>VAT %</label><input type="number" id="vatInput" value="16" min="0"></div>
+      </div>
+
+      <div class="qb-totals" id="totalsBox"></div>
+
+      <div class="qb-actions">
+        <button class="qb-btn primary" onclick="generatePDF()">Download / Print PDF</button>
+        <button class="qb-btn wa" onclick="sendWhatsApp()">Send via WhatsApp</button>
+        <button class="qb-btn ghost" onclick="saveQuote()">Save Quote</button>
+        <button class="qb-btn ghost" onclick="startNewQuote()">New Quote</button>
+      </div>
+      <div class="offline-note">Quotes are saved on this device and work fully offline — no internet needed to add items, calculate totals, or print a PDF.</div>
+    </div>
+
+    <div class="qb-panel">
+      <h3 class="qb-h">Notes / Terms</h3>
+      <textarea id="notesBox">Quotation valid for 14 days. 50% deposit required to commence work, balance on completion. Prices include standard installation unless stated otherwise.</textarea>
+    </div>
+
+    <div class="qb-panel">
+      <h3 class="qb-h">Payment Details</h3>
+      <div class="payment-box">
+        <strong>Bank Transfer</strong><br>
+        Noortech Techventures<br>
+        Kenya Commercial Bank (KCB) — Kencom Branch<br>
+        Account No: 1334618658<br>
+        Swift Code: KCBLKENX
+        <br><br>
+        <strong>M-Pesa Paybill</strong><br>
+        Paybill No: 522533<br>
+        Account No: 8881944<br>
+        Name: Noortech Techventures
+      </div>
+      <p style="font-size:11.5px;color:var(--muted);margin-top:10px;">
+        Pay directly via your bank app or M-Pesa menu using the details above — we never ask for your PIN. Once paid, tap below and we'll confirm your payment against your quote.
+      </p>
+      <button class="qb-btn pay" style="width:100%;margin-top:10px;" onclick="confirmPayment()">I've Made Payment — Notify Noortech</button>
+    </div>
+
+    <div class="qb-panel">
+      <h3 class="qb-h">Saved Quotes On This Device</h3>
+      <div id="historyStatus" style="font-size:11.5px;color:var(--muted);margin-bottom:10px;">Loading...</div>
+      <div class="item-list" id="historyList" style="max-height:240px;"></div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- PRINT-ONLY QUOTE SHEET -->
+<div id="printSheet">
+  <div class="p-header">
+    <div class="p-brand">
+      <h1>NOORTECH TECHVENTURES</h1>
+      <p>Smart Security • Networking • Automation<br>
+      +254 780 636 387 &nbsp;|&nbsp; noortechtechventures@gmail.com &nbsp;|&nbsp; Nairobi, Kenya</p>
+    </div>
+    <div class="p-meta">
+      <div class="qn" id="p-qnum"></div>
+      <div id="p-date"></div>
+    </div>
+  </div>
+
+  <div class="p-clients">
+    <div>
+      <h4>Quotation For</h4>
+      <div id="p-client"></div>
+    </div>
+    <div>
+      <h4>Site Location</h4>
+      <div id="p-location"></div>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th>Item</th><th class="num">Qty</th><th class="num">Unit Price</th><th class="num">Total</th></tr></thead>
+    <tbody id="p-itemsBody"></tbody>
+  </table>
+
+  <div class="p-totals" id="p-totals"></div>
+  <div class="p-notes" id="p-notes"></div>
+
+  <div class="p-payment">
+    <h4>Payment Details</h4>
+    <div><strong>Bank Transfer</strong> — Noortech Techventures · KCB, Kencom Branch · Acc No: 1334618658 · Swift: KCBLKENX</div>
+    <div style="margin-top:3px;"><strong>M-Pesa Paybill</strong> — Paybill: 522533 · Account No: 8881944 · Noortech Techventures</div>
+  </div>
+
+  <div class="p-footer">
+    <span>Noortech Techventures — Quotation</span>
+    <span id="p-footdate"></span>
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<h2 class="section-title">
+About Us
+</h2>
+
+<div class="about">
+
+<p>
+
+Noortech Techventures is a Kenyan technology company specializing in CCTV surveillance, networking, access control systems, biometric solutions, electric fencing, structured cabling, VoIP communication systems, Starlink internet solutions, and solar installations.
+
+</p>
+
+<br>
+
+<p>
+
+We provide reliable, scalable and cost-effective technology solutions tailored for homes, businesses, institutions and industrial environments throughout Kenya.
+
+</p>
+
+<br>
+
+<p>
+
+Our mission is to empower clients with innovative security, communication and automation solutions backed by professional support and technical excellence.
+
+</p>
+
+</div>
+
+</section>
+<section>
+
+<h2 class="section-title">
+Why Choose Us
+</h2>
+
+<div class="grid">
+
+<div class="card service-card">
+<h2>100+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="card service-card">
+<h2>24/7</h2>
+<p>Technical Support</p>
+</div>
+
+<div class="card service-card">
+<h2>10+</h2>
+<p>Technology Solutions</p>
+</div>
+
+<div class="card service-card">
+<h2>99%</h2>
+<p>Customer Satisfaction</p>
+</div>
+
+</div>
+
+</section>
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+<h2 class="section-title">
+Projects Showcase
+</h2>
+
+<div class="project-slider">
+
+<div class="slide-track">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=900">
+
+<div class="card-content">
+<h3>CCTV Deployment</h3>
+<p>Commercial surveillance system installation.</p>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900">
+
+<div class="card-content">
+<h3>Network Infrastructure</h3>
+<p>Enterprise structured networking project.</p>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=900">
+
+<div class="card-content">
+<h3>Solar Installation</h3>
+<p>Renewable energy deployment project.</p>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=900">
+
+<div class="card-content">
+<h3>Access Control System</h3>
+<p>RFID and biometric access management.</p>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900">
+
+<div class="card-content">
+<h3>Starlink Deployment</h3>
+<p>Satellite internet connectivity solution.</p>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=900">
+
+<div class="card-content">
+<h3>CCTV Deployment</h3>
+<p>Commercial surveillance system installation.</p>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900">
+
+<div class="card-content">
+<h3>Network Infrastructure</h3>
+<p>Enterprise structured networking project.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<br><br>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Commercial CCTV Project</h3>
+
+<p>
+Supply, installation and commissioning of surveillance systems for commercial premises.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Corporate Network Upgrade</h3>
+
+<p>
+Structured cabling, switching and wireless networking deployment.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Solar Energy System</h3>
+
+<p>
+Complete solar backup and energy management installation.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- PARTNERS SECTION -->
+
+<section id="partners">
+
+<h2 class="section-title">
+Our Partners
+</h2>
+
+<div class="partner-grid">
+
+<a href="https://sparcomsolutions.co.ke/" target="_blank">
+
+<div class="partner-card">
+<img
+src="images/sparcom-logo.png"
+style="height:80px;margin-bottom:20px;">
+<h3>Sparcom Solutions</h3>
+
+<p>
+Security, networking and ICT solutions partner.
+</p>
+
+</div>
+
+</a>
+
+<a href="https://sasire.com/" target="_blank">
+
+<div class="partner-card">
+<img
+src="images/Sasire-logo.png"
+style="height:80px;margin-bottom:20px;">
+<h3>Sasire Designs</h3>
+
+<p>
+Creative branding, web and design solutions.
+</p>
+
+</div>
+
+</a>
+
+<a href="https://www.mervonn.com/" target="_blank">
+
+<div class="partner-card">
+<img
+src="images/mervonn-logo.png"
+style="height:80px;margin-bottom:20px;">
+<h3>Mervon Technologies</h3>
+
+<p>
+Technology and enterprise systems integration partner.
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- SOCIAL MEDIA SECTION -->
+
+<section id="social">
+
+<h2 class="section-title">
+Connect With Us
+</h2>
+
+<div class="social-grid">
+
+<a href="https://www.facebook.com/share/17ovpUVc1A/" target="_blank">
+
+<div class="social-card">
+
+<i class="fab fa-facebook"></i>
+
+<h3>Facebook</h3>
+
+</div>
+
+</a>
+
+<a href="https://www.instagram.com/noortech_techventures" target="_blank">
+
+<div class="social-card">
+
+<i class="fab fa-instagram"></i>
+
+<h3>Instagram</h3>
+
+</div>
+
+</a>
+
+<a href="https://www.threads.com/@noortech_techventures" target="_blank">
+
+<div class="social-card">
+
+<i class="fab fa-threads"></i>
+
+<h3>Threads</h3>
+
+</div>
+
+</a>
+
+<a href="https://www.tiktok.com/@noortech_techventures" target="_blank">
+
+<div class="social-card">
+
+<i class="fab fa-tiktok"></i>
+
+<h3>TikTok</h3>
+
+</div>
+
+</a>
+
+<a href="https://x.com/Noortech" target="_blank">
+
+<div class="social-card">
+
+<i class="fab fa-x-twitter"></i>
+
+<h3>X</h3>
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section>
+
+<div class="card"
+style="padding:60px;text-align:center;">
+
+<h2>
+Ready To Secure & Automate Your Business?
+</h2>
+
+<br>
+
+<a
+href="#quote-builder"
+class="btn">
+
+Build My Quote
+
+</a>
+
+<a
+href="https://wa.me/254780636387"
+class="btn"
+style="background:transparent;border:2px solid #fff;">
+
+Talk To An Expert
+
+</a>
+
+</div>
+
+</section>
+<section id="contact">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="contact-wrapper">
+
+<div>
+
+<h3>
+Get In Touch
+</h3>
+
+<br>
+
+<p>
+<i class="fas fa-phone"></i>
++254 795 660 291
+</p>
+
+<br>
+
+<p>
+<i class="fab fa-whatsapp"></i>
++254 780 636 387
+</p>
+
+<br>
+
+<p>
+<i class="fas fa-envelope"></i>
+noortechtechventures@gmail.com
+</p>
+
+<br>
+
+<p>
+<i class="fas fa-location-dot"></i>
+Nairobi, Kenya
+</p>
+
+</div>
+
+<div>
+
+<form class="contact-form" onsubmit="sendQuote(event)">
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required>
+
+<input
+type="text"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+<textarea
+id="message"
+rows="6"
+placeholder="Tell us about your project..."
+required></textarea>
+
+<button type="submit">
+Request Quote
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<h2>
+NOORTECH TECHVENTURES
+</h2>
+
+<p>
+Smart Security • Networking • Automation
+</p>
+
+<div class="footer-links">
+
+<a href="#home">Home</a>
+
+<a href="#products">Products</a>
+
+<a href="#services">Services</a>
+
+<a href="#quote-builder">Get Quote</a>
+
+<a href="#about">About</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+<div style="font-size:25px;">
+
+<a href="https://www.facebook.com/share/17ovpUVc1A/" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+&nbsp;&nbsp;
+
+<a href="https://www.instagram.com/noortech_techventures" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+&nbsp;&nbsp;
+
+<a href="https://www.tiktok.com/@noortech_techventures" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+&nbsp;&nbsp;
+
+<a href="https://x.com/Noortech" target="_blank">
+<i class="fab fa-x-twitter"></i>
+</a>
+
+</div>
+
+<br>
+
+<p>
+Copyright © 2026 Noortech Techventures. All Rights Reserved.
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu(){
+
+document
+.getElementById("menu")
+.classList
+.toggle("active");
+
+}
+
+function filterProducts(category){
+
+let cards =
+document.querySelectorAll(".product-card");
+
+cards.forEach(card=>{
+
+if(category==="all"){
+
+card.style.display="block";
+
+}
+
+else{
+
+if(card.classList.contains(category)){
+
+card.style.display="block";
+
+}
+
+else{
+
+card.style.display="none";
+
+}
+
+}
+
+});
+
+}
+
+function sendQuote(e){
+
+e.preventDefault();
+
+let name =
+document.getElementById("name").value;
+
+let phone =
+document.getElementById("phone").value;
+
+let email =
+document.getElementById("email").value;
+
+let message =
+document.getElementById("message").value;
+
+let whatsappMessage =
+`NOORTECH TECHVENTURES QUOTE REQUEST
+
+Name: ${name}
+
+Phone: ${phone}
+
+Email: ${email}
+
+Project Details:
+${message}`;
+
+let url =
+"https://wa.me/254780636387?text="
++
+encodeURIComponent(whatsappMessage);
+
+window.open(url,'_blank');
+
+}
+
+</script>
+
+<script>
+const CATALOG = [
+["CCTV Systems","2MP Hikvision Dome Camera","Indoor HD surveillance camera (20m IR)",2500],
+["CCTV Systems","2MP Hikvision Bullet Camera","Outdoor HD camera (30m IR weatherproof)",2600],
+["CCTV Systems","5MP Hikvision Dome Camera","High resolution indoor camera",4500],
+["CCTV Systems","5MP Hikvision Bullet Camera","High resolution outdoor camera",4800],
+["CCTV Systems","8 Channel DVR","Digital video recorder for up to 8 cameras",8500],
+["CCTV Systems","16 Channel DVR","DVR for up to 16 cameras",12000],
+["CCTV Systems","1TB Surveillance HDD","Storage for CCTV recording",6500],
+["CCTV Systems","2TB Surveillance HDD","Extended CCTV storage",9500],
+["CCTV Systems","CCTV Installation (Per Camera)","Installation, cabling & setup",1500],
+["Networking","UTP Cat6 Cable (305m)","High-speed network cable",9500],
+["Networking","RJ45 Connectors (Pack)","Network connectors for LAN termination",1500],
+["Networking","24 Port Patch Panel","Structured cabling termination panel",8500],
+["Networking","48 Port Patch Panel","High density patch panel",12000],
+["Networking","24 Port PoE Switch","Network switch with power over ethernet",28000],
+["Networking","48 Port Switch","High capacity network switch",35000],
+["Networking","Data Point Installation","LAN socket installation per point",1500],
+["Networking","Rack Cabinet 9U","Wall-mounted network rack",9500],
+["Networking","Rack Cabinet 32U","Floor standing server rack",45000],
+["Access Control","ZKTeco F18 Biometric Device","Fingerprint & RFID access control",18500],
+["Access Control","RFID Cards","User access cards",150],
+["Access Control","Magnetic Lock","Electromagnetic door lock",4500],
+["Access Control","Exit Button","Door exit switch",800],
+["Access Control","Access Control Installation","Full setup and configuration",8000],
+["Electric Fence","Stafix Energizer","High voltage fence energizer",18000],
+["Electric Fence","Gallagher Energizer","Premium fence energizer",35000],
+["Electric Fence","Electric Fence Wire","High tensile fencing wire (per roll)",8500],
+["Electric Fence","Insulators","Fence insulation accessories",50],
+["Electric Fence","Electric Fence Installation","Complete installation per meter",450],
+["Alarm Systems","Burglar Alarm Panel","Central alarm control unit",12000],
+["Alarm Systems","Motion Detector (PIR)","Intrusion detection sensor",2500],
+["Alarm Systems","Door/Window Sensor","Magnetic contact sensor",1500],
+["Alarm Systems","Indoor Siren","Alarm sounder indoor",3000],
+["Alarm Systems","Outdoor Siren","Weatherproof alarm siren",6500],
+["Alarm Systems","Alarm Installation","Complete system setup",10000],
+["Fire Alarm Systems","Smoke Detector","Fire/smoke detection sensor",3500],
+["Fire Alarm Systems","Heat Detector","Temperature-based fire sensor",4000],
+["Fire Alarm Systems","Fire Alarm Panel","System control panel",25000],
+["Fire Alarm Systems","Manual Call Point","Break glass fire trigger",2500],
+["Fire Alarm Systems","Fire Alarm Installation","Full system installation",15000],
+["Automatic Gates","Centurion Sliding Gate Motor","Automated gate motor system",65000],
+["Automatic Gates","Gate Remote Control","Wireless gate remote",2500],
+["Automatic Gates","Photocells","Safety sensors for gates",4500],
+["Automatic Gates","Gate Installation","Full installation & setup",25000],
+["Intercom Systems","Audio Intercom Kit","Basic communication system",8500],
+["Intercom Systems","Video Intercom Kit","Video door communication system",18000],
+["Intercom Systems","Intercom Installation","Setup and configuration",8000],
+["General Services","Site Survey","Technical assessment and planning",3000],
+["General Services","System Maintenance","Routine system servicing",5000],
+["General Services","Troubleshooting & Repair","Fault diagnosis and repair",4000],
+["General Services","Consultation Fee","Technical consultation",2000],
+["VOIP & GSM Gateways","Yeastar TG800 – 8 Port GSM","8 port GSM gateway for call routing",109000],
+["VOIP & GSM Gateways","Yeastar TG400 – 4 Port GSM","4 port GSM gateway",72000],
+["VOIP & GSM Gateways","Yeastar TG200 – 2 Port GSM","2 port GSM gateway",35000],
+["VOIP & GSM Gateways","Grandstream GXW4104","4 Port FXO VoIP Gateway",28500],
+["PBX Systems","Yeastar P560 VoIP PBX","Enterprise IP PBX system",120000],
+["PBX Systems","Yeastar S50 VoIP PBX","Mid-level business PBX",65000],
+["PBX Systems","Grandstream UCM6302","Advanced IP PBX system",60000],
+["PBX Systems","NEC SI2100 PBX System","3 trunk 8 extension system",50000],
+["IP Phones","Cisco CP-7841 IP Phone","Enterprise desk IP phone",22000],
+["IP Phones","Fanvil X3SP IP Phone","Color screen VoIP phone",6500],
+["IP Phones","Yealink T31P","Entry-level IP phone",6900],
+["Routers","TP-Link Archer AX10","WiFi 6 router AX1500",8500],
+["Routers","MikroTik RB4011iGS+RM","Enterprise router",32000],
+["Routers","D-Link DIR-812M","Dual band WiFi router",7500],
+["Routers","Mercusys MW306R","Budget wireless router",5800],
+["Firewalls","Ruijie RG-WALL Firewall","Next-gen firewall appliance",105000],
+["Firewalls","Cisco Meraki MX64","Cloud-managed firewall",36000],
+["Firewalls","Firewall Installation Service","Configuration and deployment",90000],
+["Switches (Enterprise)","Cisco Catalyst 9200 48 Port","PoE+ managed enterprise switch",420000],
+["Switches (Enterprise)","Cisco C9300 48 Port","High-end enterprise PoE switch",460000],
+["Switches (Enterprise)","Ubiquiti UniFi 48 Port PoE","Managed PoE switch",175000],
+["Switches (Enterprise)","Ubiquiti USW-24-PoE","24 port PoE switch",82000],
+["Switches (SMB)","TP-Link 24 Port Gigabit Switch","Rackmount network switch",15500],
+["Switches (SMB)","D-Link 8 Port Gigabit Switch","Desktop switch",9500],
+["Switches (SMB)","Tenda 16 Port Switch","Basic LAN switch",3500],
+["Switches (SMB)","Hikvision 8 Port PoE Switch","CCTV PoE switch",7200],
+["Network Cabling","Dahua CAT6 Cable 305m","Full copper network cable",16500],
+["Network Cabling","Hikvision CAT6 Cable 305m","High quality LAN cable",17500],
+["Network Cabling","D-Link CAT6 Cable 305m","Structured cabling cable",16500],
+["Network Cabling","Outdoor CAT6 Cable","Weatherproof LAN cable",7800],
+["Patch & Accessories","CAT6 Patch Cord 3m","LAN connection cable",650],
+["Patch & Accessories","RJ45 Connectors","Connector pack",1800],
+["Patch & Accessories","24 Port Patch Panel","Cable management panel",10000],
+["Patch & Accessories","Keystone Jack CAT6","Data socket module",650],
+["Network Racks","6U Wall Mount Rack","Small network cabinet",7200],
+["Network Racks","9U Network Cabinet","Medium rack cabinet",10500],
+["Network Racks","42U Server Rack","Large data cabinet",60000],
+["WiFi & Extenders","TP-Link RE305 Extender","WiFi signal booster",4800],
+["WiFi & Extenders","D-Link DAP-1610 Extender","Wall plug extender",4200],
+["CCTV Cameras","2MP Dome Camera","Indoor CCTV camera",1800],
+["CCTV Cameras","2MP Bullet Camera","Outdoor CCTV camera",1800],
+["CCTV Cameras","4MP Dome Camera","High resolution camera",4800],
+["CCTV Cameras","4MP Bullet Camera","Outdoor HD camera",5500],
+["CCTV Systems","Hikvision 4 Camera Kit","Complete CCTV system",36000],
+["CCTV Systems","Dahua 4 Camera Kit","Full surveillance kit",30000],
+["CCTV Storage","1TB Surveillance HDD","CCTV storage drive",5500],
+["CCTV Storage","4TB WD Purple HDD","High capacity surveillance storage",15500],
+["CCTV Recorders","Dahua 64 Channel NVR","Network video recorder",70000],
+["Electric Fence","Stafix Energizer (Alt)","Electric fence controller",21000],
+["Electric Fence","Gallagher Energizer (Alt)","Premium fence energizer",40000],
+["Electric Fence","Fence Installation (Alt)","Per meter installation",600],
+["Access Control","ZKTeco F18 Biometric (Alt)","Fingerprint access device",22000],
+["Access Control","RFID Cards (Alt)","Access control cards",200],
+["Access Control","Magnetic Lock (Alt)","Electromagnetic lock",5500],
+["Alarm Systems","Burglar Alarm Panel (Alt)","Intrusion detection system",15000],
+["Alarm Systems","Motion Detector PIR (Alt)","Security sensor",3200],
+["Alarm Systems","Outdoor Siren (Alt)","Alarm siren",7800],
+["Fire Alarm Systems","Smoke Detector (Alt)","Fire detection sensor",4200],
+["Fire Alarm Systems","Fire Alarm Panel (Alt)","System control unit",30000],
+["Gate Automation","Centurion D5 EVO Gate Motor","Sliding gate automation kit",72000],
+["Gate Automation","Centurion D6 Smart Motor","Advanced gate motor",78000],
+["Gate Automation","Swing Gate Motor","Automatic swing gate system",120000],
+["Intercom Systems","Audio Intercom Kit (Alt)","Basic communication system",10000],
+["Intercom Systems","Video Intercom Kit (Alt)","Video communication system",22000],
+["TV & Displays","TCL 32\" Smart TV","Smart television",19000],
+["TV & Displays","Hisense 43\" 4K TV","UHD Smart TV",33000],
+["TV & Displays","Samsung 55\" UHD TV","Crystal UHD display",65000],
+["Streaming Devices","Mi TV Stick","Android streaming device",6000],
+["Streaming Devices","Chromecast with Google TV","Smart streaming device",9500],
+["Software & Security","Kaspersky Standard 1 Device","Antivirus license",2500],
+["Software & Security","Kaspersky Plus 3 Devices","Internet security",3500],
+["Services","CCTV Installation (Per Point)","Per camera installation",2500],
+["Services","Network Installation (Per Point)","Data point setup",2500],
+["Services","System Maintenance (Contract)","Routine servicing",7000],
+["Services","Site Survey (Standard)","Technical site visit",5000],
+["Services","Consultation Fee (Standard)","Professional advisory",3000],
+].map((r,i)=>({id:i, category:r[0], name:r[1], desc:r[2], price:r[3]}));
+
+let activeCategory = "All";
+let searchTerm = "";
+let quote = [];
+let quoteNum = "QTN-" + String(Math.floor(100000+Math.random()*900000)).slice(0,6);
+const STORAGE_KEY = "noortech_quotes";
+
+const fmt = n => "KES " + Number(n).toLocaleString('en-KE', {maximumFractionDigits:0});
+
+function getSavedQuotes(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  }catch(e){ return {}; }
+}
+function setSavedQuotes(obj){
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
+    return true;
+  }catch(e){ return false; }
+}
+
+function initQuoteBuilder(){
+  document.getElementById('quoteNumDisplay').textContent = quoteNum;
+
+  const cats = ["All", ...new Set(CATALOG.map(i=>i.category))];
+  const tabWrap = document.getElementById('catTabs');
+  tabWrap.innerHTML = cats.map(c=>`<div class="cat-tab ${c===activeCategory?'active':''}" data-cat="${c}">${c}</div>`).join('');
+  tabWrap.querySelectorAll('.cat-tab').forEach(t=>{
+    t.onclick = ()=>{ activeCategory = t.dataset.cat; renderCatalog(); tabWrap.querySelectorAll('.cat-tab').forEach(x=>x.classList.toggle('active', x===t)); };
+  });
+
+  document.getElementById('searchBox').oninput = (e)=>{ searchTerm = e.target.value.toLowerCase(); renderCatalog(); };
+  document.getElementById('discountInput').oninput = renderTotals;
+  document.getElementById('vatInput').oninput = renderTotals;
+
+  renderCatalog();
+  renderQuote();
+  loadHistory();
+}
+
+function renderCatalog(){
+  const list = document.getElementById('itemList');
+  let items = CATALOG;
+  if(activeCategory !== "All") items = items.filter(i=>i.category===activeCategory);
+  if(searchTerm) items = items.filter(i=> i.name.toLowerCase().includes(searchTerm) || i.desc.toLowerCase().includes(searchTerm));
+  if(items.length===0){ list.innerHTML = '<div class="qb-empty">No matching items.</div>'; return; }
+  list.innerHTML = items.map(i=>`
+    <div class="item-row">
+      <div class="item-info">
+        <div class="iname">${i.name}</div>
+        <div class="idesc">${i.desc}</div>
+      </div>
+      <div class="item-price">${fmt(i.price)}</div>
+      <button class="add-btn" onclick="addItem(${i.id})">+</button>
+    </div>
+  `).join('');
+}
+
+function addItem(id){
+  const existing = quote.find(q=>q.id===id);
+  if(existing){ existing.qty++; }
+  else{
+    const src = CATALOG.find(i=>i.id===id);
+    quote.push({...src, qty:1});
+  }
+  renderQuote();
+  document.getElementById('quote-builder').scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+
+function quickAdd(name, price, category){
+  const existing = quote.find(q=>q.name===name);
+  if(existing){ existing.qty++; }
+  else{ quote.push({id:'custom-'+name, category, name, desc:'', price, qty:1}); }
+  renderQuote();
+  document.getElementById('quote-builder').scrollIntoView({behavior:'smooth'});
+}
+
+function goToQuoteCategory(catName){
+  activeCategory = catName;
+  document.querySelectorAll('.cat-tab').forEach(t=>t.classList.toggle('active', t.dataset.cat===catName));
+  searchTerm = '';
+  document.getElementById('searchBox').value = '';
+  renderCatalog();
+  document.getElementById('quote-builder').scrollIntoView({behavior:'smooth'});
+}
+
+function changeQty(id, delta){
+  const q = quote.find(q=>q.id===id);
+  if(!q) return;
+  q.qty += delta;
+  if(q.qty <= 0) quote = quote.filter(x=>x.id!==id);
+  renderQuote();
+}
+function setQty(id, val){
+  const q = quote.find(q=>q.id===id);
+  if(!q) return;
+  const n = parseInt(val);
+  if(isNaN(n) || n<=0){ quote = quote.filter(x=>x.id!==id); }
+  else{ q.qty = n; }
+  renderQuote();
+}
+function removeItem(id){
+  quote = quote.filter(x=>x.id!==id);
+  renderQuote();
+}
+
+function renderQuote(){
+  const box = document.getElementById('quoteItems');
+  if(quote.length===0){
+    box.innerHTML = '<div class="qb-empty">No items yet. Tap + on any catalog item, or use "Add to Quote" on a product/service above.</div>';
+  } else {
+    box.innerHTML = quote.map(q=>`
+      <div class="qi-row">
+        <div class="qi-name">${q.name}<span class="cat">${q.category}</span></div>
+        <div class="qi-qty">
+          <button onclick="changeQty('${q.id}',-1)">−</button>
+          <input type="text" value="${q.qty}" onchange="setQty('${q.id}', this.value)">
+          <button onclick="changeQty('${q.id}',1)">+</button>
+        </div>
+        <div class="qi-line-total">${fmt(q.price*q.qty)}</div>
+        <button class="qi-remove" onclick="removeItem('${q.id}')">✕</button>
+      </div>
+    `).join('');
+  }
+  renderTotals();
+  updateFloatBadge();
+}
+
+function updateFloatBadge(){
+  const badge = document.getElementById('floatBadge');
+  if(badge) badge.textContent = quote.reduce((s,q)=>s+q.qty,0);
+}
+
+function computeTotals(){
+  const subtotal = quote.reduce((s,q)=>s+q.price*q.qty,0);
+  const discount = Math.min(parseFloat(document.getElementById('discountInput').value)||0, subtotal);
+  const vatPct = parseFloat(document.getElementById('vatInput').value)||0;
+  const afterDiscount = subtotal - discount;
+  const vat = afterDiscount * (vatPct/100);
+  const grand = afterDiscount + vat;
+  return {subtotal, discount, vatPct, vat, grand};
+}
+
+function renderTotals(){
+  const t = computeTotals();
+  document.getElementById('totalsBox').innerHTML = `
+    <div class="qb-totals-row"><span>Subtotal</span><span>${fmt(t.subtotal)}</span></div>
+    <div class="qb-totals-row"><span>Discount</span><span>− ${fmt(t.discount)}</span></div>
+    <div class="qb-totals-row"><span>VAT (${t.vatPct}%)</span><span>${fmt(t.vat)}</span></div>
+    <div class="qb-totals-row grand"><span>Total</span><span class="val">${fmt(t.grand)}</span></div>
+  `;
+}
+
+function startNewQuote(){
+  quote = [];
+  document.getElementById('discountInput').value = 0;
+  document.getElementById('vatInput').value = 16;
+  document.getElementById('clientName').value = '';
+  document.getElementById('clientPhone').value = '';
+  document.getElementById('clientEmail').value = '';
+  document.getElementById('clientLocation').value = '';
+  document.getElementById('notesBox').value = 'Quotation valid for 14 days. 50% deposit required to commence work, balance on completion. Prices include standard installation unless stated otherwise.';
+  quoteNum = "QTN-" + String(Math.floor(100000+Math.random()*900000)).slice(0,6);
+  document.getElementById('quoteNumDisplay').textContent = quoteNum;
+  renderQuote();
+}
+
+function saveQuote(){
+  if(quote.length===0){ alert("Add at least one item before saving."); return; }
+  const t = computeTotals();
+  const record = {
+    quoteNum,
+    date: new Date().toISOString(),
+    client: {
+      name: document.getElementById('clientName').value,
+      phone: document.getElementById('clientPhone').value,
+      email: document.getElementById('clientEmail').value,
+      location: document.getElementById('clientLocation').value,
+    },
+    notes: document.getElementById('notesBox').value,
+    discount: parseFloat(document.getElementById('discountInput').value)||0,
+    vatPct: parseFloat(document.getElementById('vatInput').value)||0,
+    items: quote,
+    total: t.grand,
+  };
+  const all = getSavedQuotes();
+  all[quoteNum] = record;
+  const ok = setSavedQuotes(all);
+  document.getElementById('historyStatus').textContent = ok ? `Saved ${quoteNum} on this device` : 'Save failed — storage may be full or disabled.';
+  loadHistory();
+}
+
+function loadHistory(){
+  const statusEl = document.getElementById('historyStatus');
+  const listEl = document.getElementById('historyList');
+  const all = getSavedQuotes();
+  const records = Object.values(all);
+  if(records.length===0){
+    statusEl.textContent = 'No saved quotes yet on this device.';
+    listEl.innerHTML = '';
+    return;
+  }
+  records.sort((a,b)=> new Date(b.date) - new Date(a.date));
+  statusEl.textContent = `${records.length} saved quote${records.length===1?'':'s'} on this device`;
+  listEl.innerHTML = records.map(r=>`
+    <div class="item-row">
+      <div class="item-info">
+        <div class="iname">${r.quoteNum} — ${r.client.name || 'No client name'}</div>
+        <div class="idesc">${new Date(r.date).toLocaleDateString('en-KE',{year:'numeric',month:'short',day:'numeric'})} · ${fmt(r.total)}</div>
+      </div>
+      <button class="add-btn" title="Reload this quote" onclick='loadQuoteFromHistory(${JSON.stringify(r.quoteNum)})'>↺</button>
+    </div>
+  `).join('');
+}
+
+function loadQuoteFromHistory(qNum){
+  const all = getSavedQuotes();
+  const rec = all[qNum];
+  if(!rec) return;
+  quoteNum = rec.quoteNum;
+  document.getElementById('quoteNumDisplay').textContent = quoteNum;
+  document.getElementById('clientName').value = rec.client.name||'';
+  document.getElementById('clientPhone').value = rec.client.phone||'';
+  document.getElementById('clientEmail').value = rec.client.email||'';
+  document.getElementById('clientLocation').value = rec.client.location||'';
+  document.getElementById('notesBox').value = rec.notes||'';
+  document.getElementById('discountInput').value = rec.discount||0;
+  document.getElementById('vatInput').value = rec.vatPct||16;
+  quote = rec.items || [];
+  renderQuote();
+  document.getElementById('quote-builder').scrollIntoView({behavior:'smooth'});
+}
+
+function buildPrintSheet(){
+  const t = computeTotals();
+  document.getElementById('p-qnum').textContent = quoteNum;
+  document.getElementById('p-date').textContent = new Date().toLocaleDateString('en-KE', {year:'numeric', month:'long', day:'numeric'});
+  document.getElementById('p-footdate').textContent = new Date().toLocaleDateString('en-KE');
+
+  const cName = document.getElementById('clientName').value || '—';
+  const cPhone = document.getElementById('clientPhone').value;
+  const cEmail = document.getElementById('clientEmail').value;
+  document.getElementById('p-client').innerHTML = `${cName}<br>${cPhone||''}${cPhone&&cEmail?' · ':''}${cEmail||''}`;
+  document.getElementById('p-location').textContent = document.getElementById('clientLocation').value || '—';
+
+  document.getElementById('p-itemsBody').innerHTML = quote.map(q=>`
+    <tr>
+      <td>${q.name}<div class="p-cat">${q.category}</div></td>
+      <td class="num">${q.qty}</td>
+      <td class="num">${fmt(q.price)}</td>
+      <td class="num">${fmt(q.price*q.qty)}</td>
+    </tr>
+  `).join('') || `<tr><td colspan="4">No items added.</td></tr>`;
+
+  document.getElementById('p-totals').innerHTML = `
+    <div><span>Subtotal</span><span>${fmt(t.subtotal)}</span></div>
+    <div><span>Discount</span><span>− ${fmt(t.discount)}</span></div>
+    <div><span>VAT (${t.vatPct}%)</span><span>${fmt(t.vat)}</span></div>
+    <div class="grand"><span>Total</span><span>${fmt(t.grand)}</span></div>
+  `;
+  document.getElementById('p-notes').textContent = document.getElementById('notesBox').value;
+}
+
+function generatePDF(){
+  if(quote.length===0){ alert("Add at least one item before generating a quotation."); return; }
+  buildPrintSheet();
+  window.print();
+}
+
+function sendWhatsApp(){
+  if(quote.length===0){ alert("Add at least one item before sending."); return; }
+  const t = computeTotals();
+  const cName = document.getElementById('clientName').value || 'Client';
+  let msg = `NOORTECH TECHVENTURES QUOTATION\n${quoteNum}\n\nClient: ${cName}\n\nITEMS:\n`;
+  quote.forEach(q=>{ msg += `- ${q.name} x${q.qty} — ${fmt(q.price*q.qty)}\n`; });
+  msg += `\nSubtotal: ${fmt(t.subtotal)}\nDiscount: -${fmt(t.discount)}\nVAT (${t.vatPct}%): ${fmt(t.vat)}\nTOTAL: ${fmt(t.grand)}\n\n${document.getElementById('notesBox').value}`;
+  msg += `\n\nPAYMENT DETAILS\nBank: KCB, Kencom Branch\nAcc No: 1334618658 (Noortech Techventures)\nSwift: KCBLKENX\n\nM-Pesa Paybill: 522533\nAccount No: 8881944`;
+  const url = "https://wa.me/254780636387?text=" + encodeURIComponent(msg);
+  window.open(url, '_blank');
+}
+
+function confirmPayment(){
+  if(quote.length===0){ alert("Add items and save your quote before confirming payment."); return; }
+  const t = computeTotals();
+  const cName = document.getElementById('clientName').value || 'Client';
+  const msg = `PAYMENT CONFIRMATION\n\nHi Noortech, I have paid for quote ${quoteNum}.\n\nName: ${cName}\nAmount Paid: ${fmt(t.grand)}\n\nI'm attaching my M-Pesa/bank confirmation message. Please verify and confirm receipt.`;
+  const url = "https://wa.me/254780636387?text=" + encodeURIComponent(msg);
+  window.open(url, '_blank');
+}
+
+initQuoteBuilder();
+
+</script>
+
+<a
+href="https://wa.me/254780636387"
+class="whatsapp-float"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<button class="quote-float" onclick="document.getElementById('quote-builder').scrollIntoView({behavior:'smooth'})" title="View my quote">
+<i class="fas fa-file-invoice"></i>
+<span class="badge" id="floatBadge">0</span>
+</button>
+
+</body>
+</html>
